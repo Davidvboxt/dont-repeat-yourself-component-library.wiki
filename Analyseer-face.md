@@ -1,5 +1,3 @@
-# 1e cyclus 🔁
-
 ## Team Canvas
 > maandag 20 november 2023 · gezamelijk
 
