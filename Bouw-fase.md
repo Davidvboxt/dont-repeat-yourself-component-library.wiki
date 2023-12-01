@@ -27,6 +27,16 @@ Om een active class een speciale class te geven moest ik een nieuwe functie make
 		</div>
 	</article>
 ```
+```html
+		// Voegt class toe
+		buttonList.forEach((button) => {
+			button.addEventListener('click', () => {
+				console.log('buttonId', button.id);
+				activeId = button.id;
+				console.log(activeId);
+			});
+		});
+```
 Ik wou ervoor zorgen dat als je een rol selecteert je in de overzicht een deelnemer erbij ziet komen. Dit deed ik doormiddel van een functie in javascript. Deze code zorgt er namelijk voor dat de waarde van count steeds een plus 1 krijgt door op de rol te klikken. 
 
 ```html
