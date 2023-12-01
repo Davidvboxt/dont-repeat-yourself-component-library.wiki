@@ -1,3 +1,5 @@
+Om een active class een speciale class te geven moest ik een nieuwe functie maken. Dit deed ik doormiddel van id's .
+
 ```html
 	<article class="rollen">
 		<p id="text">Jou rol is opgeslagen!</p>
